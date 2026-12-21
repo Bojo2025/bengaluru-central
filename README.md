@@ -1,0 +1,9 @@
+# Bengaluru Central District
+
+[Play in your browser](https://bojo2025.github.io/bengaluru-central/) with a desktop keyboard and mouse. This is a single-player 3D exploration prototype.
+
+Press **1** for Brigade Road, **2** for Church Street, **3** for Commercial Street or **4** for MG Road. Use WASD to move, Shift to sprint, Space to jump and the mouse to look. Click inside the game to capture the pointer. Escape releases it.
+
+Press F to fly or land. Drag to look in flight, use Q and E for height and R to return to the overview.
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Geometry, shops and heights are approximate. See [credits and engine licences](CREDITS.txt).
