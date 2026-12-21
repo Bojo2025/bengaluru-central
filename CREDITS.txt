@@ -7,6 +7,13 @@ https://opendatacommons.org/licenses/odbl/1-0/
 Brigade Road elevation reference: Mapzen Terrain Tiles, https://registry.opendata.aws/terrain-tiles/
 Approximate local profile, not surveyed road heights.
 
+Character modelling
+The head meshes use the MakeHuman base mesh and young adult macro targets,
+released under CC0 by the MakeHuman contributors. Source files and individual
+copyright notices: https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data
+https://creativecommons.org/publicdomain/zero/1.0/
+Clothing, accessories, walking animation and street vehicles were created for this project.
+
 Godot Engine
 Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).
 Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.

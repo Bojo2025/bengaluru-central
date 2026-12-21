@@ -9,3 +9,10 @@ Press **1** for Brigade Road, **2** for Church Street, **3** for Commercial Stre
 Press F to fly or land. Drag to look in flight, use Q and E for height and R to return to the overview.
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Geometry, shops and heights are approximate. See [credits and engine licences](CREDITS.txt).
+
+
+## Street life
+
+Walk along Brigade Road, Church Street, Commercial Street and MG Road to see animated pedestrians and passing vehicles. The crowd includes saris, kurtas, salwar suits, shirts, polos and jeans. Auto-rickshaws, scooters, taxis and compact cars follow mapped street alignments. Traffic density and movements are illustrative. Moving vehicles and people are scenery, with simplified spacing and no physical interaction or driving controls. They can overlap at junctions. Parked vehicles have collision.
+
+Character heads use [MakeHuman](https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data) CC0 base geometry and adult shape targets. Outfits, accessories and traffic models are original to this project.

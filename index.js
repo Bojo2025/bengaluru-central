@@ -142,7 +142,7 @@ const Preloader = /** @constructor */ function () { // eslint-disable-line no-un
 			loaded: 0,
 			done: false,
 		};
-		return fetch(file === "index.pck" ? file + "?v=25af4259a0b0" : file).then(function (response) {
+		return fetch(file === "index.pck" ? file + "?v=e1d1013902dc" : file).then(function (response) {
 			if (!response.ok) {
 				return Promise.reject(new Error(`Failed loading file '${file}'`));
 			}
