@@ -2,6 +2,8 @@
 
 [Play in your browser](https://bojo2025.github.io/bengaluru-central/) with a desktop keyboard and mouse. This is a single-player 3D exploration prototype.
 
+Press **1** to start at the MG Road junction facing along Brigade Road. The first 90 metres descend about 2 metres toward Church Street. This is a gameplay approximation based on local feedback and the broader elevation trend in [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/). The grade blends back into the surrounding flat map. It is not a street survey.
+
 Press **1** for Brigade Road, **2** for Church Street, **3** for Commercial Street or **4** for MG Road. Use WASD to move, Shift to sprint, Space to jump and the mouse to look. Click inside the game to capture the pointer. Escape releases it.
 
 Press F to fly or land. Drag to look in flight, use Q and E for height and R to return to the overview.
