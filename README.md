@@ -6,7 +6,7 @@
 
 Click to ride the moving metro above MG Road. Press **Space** to jump or stay aboard for the automatic drop. Steer with WASD. Eliminate six bots around Brigade Road and Church Street while staying inside the shrinking cyan circle. Red markers show rivals. This is a desktop solo prototype.
 
-Move with WASD, sprint with Shift and jump with Space. Move the mouse to look, hold right click to zoom and left click to fire. R reloads the rifle. M toggles the tactical map. Escape releases the pointer. Click to replay after victory or defeat.
+Move with WASD, sprint with Shift and jump with Space. After landing, tap **F** or click to shoot. Hold either for automatic fire. Hold **Q** or right-click to aim. Move the mouse or slide one finger on the trackpad to look. The arrow keys also turn the camera, even if the browser cannot capture the mouse. R reloads the rifle. M toggles the tactical map. Escape releases the pointer. Click to replay after victory or defeat.
 
 ## City explorer
 
