@@ -1,6 +1,16 @@
 # Bengaluru Central District
 
-[Play in your browser](https://bojo2025.github.io/bengaluru-central/) with a desktop keyboard and mouse. This is a single-player 3D exploration prototype.
+[Play in your browser](https://bojo2025.github.io/bengaluru-central/) with a desktop keyboard and mouse.
+
+## Metro Drop
+
+Click to ride the moving metro above MG Road. Press **Space** to jump or stay aboard for the automatic drop. Steer with WASD. Eliminate six bots around Brigade Road and Church Street while staying inside the shrinking cyan circle. Red markers show rivals. This is a desktop solo prototype.
+
+Move with WASD, sprint with Shift and jump with Space. Move the mouse to look, hold right click to zoom and left click to fire. R reloads the rifle. M toggles the tactical map. Escape releases the pointer. Click to replay after victory or defeat.
+
+## City explorer
+
+Press **B** to leave the round and explore with pedestrians and traffic. Press **B** again to return to Metro Drop.
 
 Press **1** to start at the MG Road junction facing along Brigade Road. The first 90 metres descend about 2 metres toward Church Street. This is a gameplay approximation based on local feedback and the broader elevation trend in [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/). The grade blends back into the surrounding flat map. It is not a street survey.
 
