@@ -1,10 +1,10 @@
 # Bengaluru Central District
 
-[Play in your browser](https://bojo2025.github.io/bengaluru-central/) with a desktop keyboard and mouse.
+[Play in your browser](https://bojo2025.github.io/bengaluru-central/) with a desktop keyboard and mouse or landscape touch controls.
 
 ## Metro Drop
 
-Click to ride the moving metro above MG Road. Press **Space** to jump or stay aboard for the automatic drop. Steer with WASD. Eliminate six bots around Brigade Road and Church Street while staying inside the shrinking cyan circle. Red markers show rivals. This is a desktop solo prototype.
+Click to ride the moving metro above MG Road. Press **Space** to jump or stay aboard for the automatic drop. Steer with WASD. Eliminate three bots around Brigade Road and Church Street while staying inside the shrinking cyan circle. Red markers show rivals. Walk over cases to collect loot. Use C to crouch, H to heal and X to switch weapons after picking up the carbine. On touchscreens, tap to board and jump, then use the left stick to move and drag on the right to look.
 
 Move with WASD, sprint with Shift and jump with Space. After landing, tap **F** or click to shoot. Hold either for automatic fire. Hold **Q** or right-click to aim. Move the mouse or slide one finger on the trackpad to look. The arrow keys also turn the camera, even if the browser cannot capture the mouse. R reloads the rifle. M toggles the tactical map. Escape releases the pointer. Click to replay after victory or defeat.
 
