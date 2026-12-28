@@ -2117,7 +2117,7 @@ https://polyhaven.com/a/aerial_asphalt_01
 https://polyhaven.com/a/kloofendal_43d_clear_puresky
 Concrete034, ambientCG, CC0 https://ambientcg.com/view?id=Concrete034
 MPFB 2.0.18 / MakeHuman base meshes and targets https://extensions.blender.org/add-ons/mpfb/
-Locomotion data from the CMU Graphics Lab Motion Capture Database, clips 02_01 and 02_03.
+Motion curves from the CMU Graphics Lab Motion Capture Database. Walk and run 02_01 and 02_03, jump and landing 02_04, crouch 136_09, recoil 79_96 and fall timing 90_16.
 The data used in this project was obtained from mocap.cs.cmu.edu.
 The database was created with funding from NSF EIA-0196217.
 BVH conversion by Bruce Hahne https://github.com/una-dinosauria/cmu-mocap

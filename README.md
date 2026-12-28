@@ -26,3 +26,7 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 Walk along Brigade Road, Church Street, Commercial Street and MG Road to see animated pedestrians and passing vehicles. The crowd includes saris, kurtas, salwar suits, shirts, polos and jeans. Auto-rickshaws, scooters, taxis and compact cars follow mapped street alignments. Traffic density and movements are illustrative. Moving vehicles and people are scenery, with simplified spacing and no physical interaction or driving controls. They can overlap at junctions. Parked vehicles have collision.
 
 Character heads use [MakeHuman](https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data) CC0 base geometry and adult shape targets. Outfits, accessories and traffic models are original to this project.
+
+## City visuals
+
+MG Road and Brigade Road feature physical shop signs, bilingual street boards, detailed commercial facades, and instanced shade trees. The street furniture, sign translations, shop placement and architecture are illustrative. The game combines MakeHuman and MPFB proportions with custom modeled clothing and procedural animation. CMU motion curves drive walking, running, jumping, crouching, recoil and fall timing. See the [credits](CREDITS.txt) for sources.
