@@ -30,3 +30,7 @@ Character heads use [MakeHuman](https://github.com/makehumancommunity/makehuman/
 ## City visuals
 
 MG Road and Brigade Road feature physical shop signs, bilingual street boards, detailed commercial facades, and instanced shade trees. The street furniture, sign translations, shop placement and architecture are illustrative. The game combines MakeHuman and MPFB proportions with custom modeled clothing and procedural animation. CMU motion curves drive walking, running, jumping, crouching, recoil and fall timing. See the [credits](CREDITS.txt) for sources.
+
+## Street encounters
+
+Jump from the moving metro or stay aboard for the automatic launch. Use WASD or the touch stick to steer during the dive. Shots alert nearby pedestrians, who duck and run along the sidewalk. Civilian pedestrians are never combat targets. Look for armed rivals and red markers. Gold hit marks indicate a body hit and red marks indicate a headshot. Eliminated fighters drop supplies. Rivals can heal in cover, react to reloads and push harder in the final ten.
