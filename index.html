@@ -101,7 +101,55 @@ body {
 #status small {margin:1.5rem 0;color:#d8e4ec;text-align:center}
 #status a {position:absolute;bottom:20px;color:#b8c6cc;font-size:12px}
 </style></head>
-	<body>
+	<body><style>
+#account {position:fixed;z-index:20;top:max(10px,env(safe-area-inset-top));right:12px;background:#101c24ed;color:white;padding:8px 12px;border-radius:9px;font:14px system-ui;max-width:90vw}
+#account button {background:#23465a;border:1px solid #6790a6;color:white;border-radius:6px;min-height:42px;padding:0 13px;font:inherit;cursor:pointer}
+#account button:disabled {opacity:.55;cursor:default}
+#identity {margin-right:8px}
+#account small {display:block;color:#ffcf7b;max-width:320px}
+</style>
+<section id="account" hidden aria-label="Player account">
+<span id="identity">Guest</span>
+<button disabled id="google">Google</button>
+<button disabled id="facebook">Facebook</button>
+<button hidden id="logout">Sign out</button>
+<small role="status" id="notice"></small>
+</section>
+<script>
+(()=>{
+ const el=id=>document.getElementById(id);
+ const panel=el("account"), google=el("google"), facebook=el("facebook"), logout=el("logout"), note=el("notice");
+ window.showLobby=show=>panel.hidden=!show;
+ for(const type of ["keydown","keyup","touchstart","touchend","mousedown","mouseup","pointerdown","pointerup"])
+   panel.addEventListener(type,event=>event.stopPropagation());
+ const config=null;
+ if(!config){note.textContent="Guest play only · Sign-in unavailable";return}
+ async function setup(){
+  const base="https://www.gstatic.com/firebasejs/11.10.0/";
+  const [{initializeApp},sdk]=await Promise.all([import(base+"firebase-app.js"),import(base+"firebase-auth.js")]);
+  const auth=sdk.getAuth(initializeApp(config));
+  sdk.onAuthStateChanged(auth,user=>{
+    el("identity").textContent=user?(user.displayName||"Signed in"):"Guest";
+    google.hidden=facebook.hidden=!!user;
+    logout.hidden=!user;
+    google.disabled=facebook.disabled=false;
+    note.textContent="";
+  });
+  async function run(action){
+    google.disabled=facebook.disabled=logout.disabled=true;
+    note.textContent="";
+    try{await action()}catch(e){
+      note.textContent=e.code==="auth/popup-closed-by-user"?"Sign-in cancelled.":"Account action failed. "+(e.code||"Try again.");
+    }finally{google.disabled=facebook.disabled=logout.disabled=false}
+  }
+  google.onclick=()=>run(()=>sdk.signInWithPopup(auth,new sdk.GoogleAuthProvider()));
+  facebook.onclick=()=>run(()=>sdk.signInWithPopup(auth,new sdk.FacebookAuthProvider()));
+  logout.onclick=()=>run(()=>sdk.signOut(auth));
+ }
+ setup().catch(()=>note.textContent="Sign-in unavailable · Guest play available");
+})();
+</script>
+
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
 		</canvas>
@@ -119,9 +167,9 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="index.js?v=432df1da0ef1"></script>
+		<script src="index.js?v=961203b098d7"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":28909948,"index.wasm":39513091},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":28911660,"index.wasm":39513091},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
