@@ -149,6 +149,18 @@ body {
  setup().catch(()=>note.textContent="Sign-in unavailable · Guest play available");
 })();
 </script>
+<script>
+window.registerMatchPause = pause => {
+  let locked = !!document.pointerLockElement;
+  document.addEventListener("pointerlockchange", () => {
+    const before = locked;
+    locked = !!document.pointerLockElement;
+    if (before && !locked) pause();
+  });
+  window.addEventListener("blur", () => pause());
+  document.addEventListener("visibilitychange", () => { if (document.hidden) pause(); });
+};
+</script>
 
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
@@ -167,9 +179,9 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="index.js?v=961203b098d7"></script>
+		<script src="index.js?v=8a6058f93b0e"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":28911660,"index.wasm":39513091},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":28917792,"index.wasm":39513091},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
